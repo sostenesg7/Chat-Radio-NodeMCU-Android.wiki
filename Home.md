@@ -6,8 +6,7 @@ O projeto em questão tem como objetivo dar suporte à troca de mensagens entre 
 
 ## _**O processo de troca de mensagens se configura da seguinte maneira:**_
 
-![Fluxo de dados](https://3.bp.blogspot.com/-OKhQK2Snfv4/WYk1p44LeKI/AAAAAAAAFGc/n0w7XNj4kMMRqgA-KGGPyMHkkTG9beXVACLcBGAs/s1600/radio.jpg)
-
+<a href="https://3.bp.blogspot.com/-OKhQK2Snfv4/WYk1p44LeKI/AAAAAAAAFGc/n0w7XNj4kMMRqgA-KGGPyMHkkTG9beXVACLcBGAs/s1600/radio.jpg" target="_blank"><img src="https://3.bp.blogspot.com/-OKhQK2Snfv4/WYk1p44LeKI/AAAAAAAAFGc/n0w7XNj4kMMRqgA-KGGPyMHkkTG9beXVACLcBGAs/s1600/radio.jpg"/></a>
 
 ## As tecnologias aqui utilizadas são:
 1. _**Aplicação Android**_
