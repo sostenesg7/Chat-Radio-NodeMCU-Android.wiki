@@ -8,6 +8,10 @@ O projeto em questão tem como objetivo dar suporte à troca de mensagens entre 
 
 <a href="https://3.bp.blogspot.com/-OKhQK2Snfv4/WYk1p44LeKI/AAAAAAAAFGc/n0w7XNj4kMMRqgA-KGGPyMHkkTG9beXVACLcBGAs/s1600/radio.jpg" target="_blank"><img src="https://3.bp.blogspot.com/-OKhQK2Snfv4/WYk1p44LeKI/AAAAAAAAFGc/n0w7XNj4kMMRqgA-KGGPyMHkkTG9beXVACLcBGAs/s1600/radio.jpg"/></a>
 
+## _**Esqumema de ligação dos pinos:**_
+
+<a href="https://raw.githubusercontent.com/sostenesg7/Chat-Radio-NodeMCU-Android/master/Circuit-Schematic/Chat-RADIO-Fritzing-Schematic.png" target="_blank"><img src="https://raw.githubusercontent.com/sostenesg7/Chat-Radio-NodeMCU-Android/master/Circuit-Schematic/Chat-RADIO-Fritzing-Schematic.png"/></a>
+
 ## As tecnologias aqui utilizadas são:
 1. _**Aplicação Android**_
 2. _**NodeMCU - ESP2866**_
