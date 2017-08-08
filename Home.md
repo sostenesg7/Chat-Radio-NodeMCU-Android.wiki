@@ -1,6 +1,6 @@
 ## Projeto de chat via rádio frequência (2.4Ghz)
 
-O projeto em questão tem como objetivo dar suporte à troca de mensagens entre dispositivos. Para tal, são utilizados componentes acessíveis e de baixo custo.
+O projeto em questão tem como objetivo dar suporte à troca de mensagens entre dispositivos. Para tal, são utilizados componentes acessíveis e de baixo custo, sendo investido aproximadamente _**R$ 60,26**_, sendo (**2xNRF24L01**, **2xModeMCU** e **2xCaregadores de bateria**).
 
 ## _**O processo de troca de mensagens se configura da seguinte maneira:**_
 
