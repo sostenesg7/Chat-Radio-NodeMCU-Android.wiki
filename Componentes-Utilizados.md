@@ -10,6 +10,6 @@
 
 ![Carregador de bateria de Lítio](https://3.bp.blogspot.com/-BFuQ6vUJuy8/WYkkqej27tI/AAAAAAAAFGE/LayLi3JWy3Q7CMSlkLsIHhtluvkS_Nf4gCLcBGAs/s1600/carregador.png)
 
-*Bateria de tablet**
+**Bateria de tablet**
 
 ![Bateria de tablet](https://1.bp.blogspot.com/-l2hUNu8oO_g/WYklPUTTAFI/AAAAAAAAFGM/9QlrYxkzC6MpQ5AAvl-xFqSCPiCEG74EQCLcBGAs/s1600/bateria.png)
