@@ -1,6 +1,4 @@
-### Welcome to the Chat-Radio-NodeMCU-Android wiki!
-
-**_Componentes utilizados no projeto:_**
+##Componentes utilizados no projeto:
 
 **Módulo de rádio -NRF 24L01 (2.4Ghz)**
 
