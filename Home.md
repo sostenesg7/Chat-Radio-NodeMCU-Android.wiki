@@ -1,5 +1,7 @@
 ## Projeto de chat via rádio frequência (2.4Ghz)
 
+### Hot links: _<a href="https://github.com/sostenesg7/Chat-Radio-NodeMCU-Android/wiki/Componentes-Utilizados">Componentes Utilizados</a>_, _<a href="https://github.com/sostenesg7/Chat-Radio-NodeMCU-Android/wiki/Imagens-do-projeto">Imagens do Projeto</a>_
+
 O projeto em questão tem como objetivo dar suporte à troca de mensagens entre dispositivos. Para tal, são utilizados componentes acessíveis e de baixo custo, sendo investido aproximadamente _**R$ 60,26**_, sendo (**2xNRF24L01**, **2xModeMCU** e **2xCaregadores de bateria**).
 
 ## _**O processo de troca de mensagens se configura da seguinte maneira:**_
