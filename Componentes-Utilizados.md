@@ -1,4 +1,4 @@
-**Módulo de rádio -NRF 24L01 (2.4Ghz)**
+**Módulo de rádio -NRF24L01 (2.4Ghz)**
 
 ![Módulo de rádio -NRF 24L01 (2.4Ghz)](https://3.bp.blogspot.com/-6i-ps7X49TU/WYkhsN3IdLI/AAAAAAAAFF0/PWw-rT-92Mk27Jgabo-TX_VM1AotNmDzwCLcBGAs/s1600/nrf24l01.png)
 
